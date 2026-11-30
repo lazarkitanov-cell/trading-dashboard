@@ -1,32 +1,65 @@
 {
-  "datum": "2026-09-04",
-  "stand": "2026-09-04 16:48",
-  "sync_ts": "2026-09-04 16:48",
-  "signal_monat": "2026-08-31",
+  "datum": "2026-11-30",
+  "stand": "2026-11-30 07:31",
+  "sync_ts": "2026-11-30 07:31",
+  "signal_monat": "2026-10-31",
   "strategie": "HAA-Balanced",
-  "regime": "defensive",
-  "regime_label": "🔴 DEFENSIV — TIP-Canary negativ",
-  "tip_momentum": -0.003971223358523623,
-  "crash": true,
+  "regime": "offensive",
+  "regime_label": "🟢 OFFENSIV — Top-4 Momentum",
+  "tip_momentum": 0.0032290358697343313,
+  "crash": false,
   "cash_fallback": "SHY",
   "ziel": [
     {
-      "ticker": "SHY",
-      "signal_ticker": "SHY",
-      "exec_ticker": "IS0F",
-      "isin": "IE00BYXPSP02",
-      "name": "Treasury 1-3Y",
-      "gewicht": 1.0
+      "ticker": "DBC",
+      "signal_ticker": "DBC",
+      "exec_ticker": "SXRS",
+      "isin": "IE00BDFL4P12",
+      "name": "Commodities",
+      "gewicht": 0.25
+    },
+    {
+      "ticker": "SPY",
+      "signal_ticker": "SPY",
+      "exec_ticker": "I500",
+      "isin": "IE00BMTX1Y45",
+      "name": "S&P 500",
+      "gewicht": 0.25
+    },
+    {
+      "ticker": "VEA",
+      "signal_ticker": "VEA",
+      "exec_ticker": "EXUS",
+      "isin": "IE0006WW1TQ4",
+      "name": "Dev. ex-US",
+      "gewicht": 0.25
+    },
+    {
+      "ticker": "IWM",
+      "signal_ticker": "IWM",
+      "exec_ticker": "XRS2",
+      "isin": "IE00BJZ2DD79",
+      "name": "Russell 2000",
+      "gewicht": 0.25
     }
   ],
   "ziel_ticker": [
-    "SHY"
+    "DBC",
+    "SPY",
+    "VEA",
+    "IWM"
   ],
   "ziel_gewichte": {
-    "SHY": 1.0
+    "DBC": 0.25,
+    "SPY": 0.25,
+    "VEA": 0.25,
+    "IWM": 0.25
   },
   "ziel_gewichte_exec": {
-    "IS0F": 1.0
+    "SXRS": 0.25,
+    "I500": 0.25,
+    "EXUS": 0.25,
+    "XRS2": 0.25
   },
   "scalable_map": {
     "SPY": "I500",
@@ -55,43 +88,43 @@
   "rankings_offensive": [
     {
       "ticker": "DBC",
-      "momentum": 0.2070688409199401,
-      "momentum_pct": 20.71
-    },
-    {
-      "ticker": "IWM",
-      "momentum": 0.10393926042921575,
-      "momentum_pct": 10.39
-    },
-    {
-      "ticker": "VEA",
-      "momentum": 0.09432163129245164,
-      "momentum_pct": 9.43
+      "momentum": 0.1950717217149045,
+      "momentum_pct": 19.51
     },
     {
       "ticker": "SPY",
-      "momentum": 0.09244971282524211,
-      "momentum_pct": 9.24
+      "momentum": 0.045482008638073834,
+      "momentum_pct": 4.55
     },
     {
-      "ticker": "VWO",
-      "momentum": 0.07525867921569662,
-      "momentum_pct": 7.53
+      "ticker": "VEA",
+      "momentum": 0.03880937172337609,
+      "momentum_pct": 3.88
+    },
+    {
+      "ticker": "IWM",
+      "momentum": 0.03069766794915879,
+      "momentum_pct": 3.07
     },
     {
       "ticker": "VNQ",
-      "momentum": 0.026214543445272215,
-      "momentum_pct": 2.62
+      "momentum": 0.022802781509779685,
+      "momentum_pct": 2.28
     },
     {
       "ticker": "IEF",
-      "momentum": -0.010381235846025183,
-      "momentum_pct": -1.04
+      "momentum": -2.8264788978077382e-05,
+      "momentum_pct": -0.0
     },
     {
       "ticker": "TLT",
-      "momentum": -0.02330944074976471,
-      "momentum_pct": -2.33
+      "momentum": -0.0024949603856164737,
+      "momentum_pct": -0.25
+    },
+    {
+      "ticker": "VWO",
+      "momentum": -0.034917284743338356,
+      "momentum_pct": -3.49
     }
   ],
   "selection_erklaerung": {
@@ -103,88 +136,88 @@
         "name": "Commodities",
         "rolle": "Offensiv",
         "rang": 1,
-        "momentum_13612u": 0.2070688409199401,
-        "momentum_pct": 20.71,
-        "ziel_gewicht": 0.0,
-        "status": "—",
-        "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+        "momentum_13612u": 0.1950717217149045,
+        "momentum_pct": 19.51,
+        "ziel_gewicht": 0.25,
+        "status": "GEWÄHLT",
+        "begruendung": "Top-4 Momentum (Rang 1/8)"
       },
       {
-        "ticker": "IWM",
-        "name": "Russell 2000",
+        "ticker": "SPY",
+        "name": "S&P 500",
         "rolle": "Offensiv",
         "rang": 2,
-        "momentum_13612u": 0.10393926042921575,
-        "momentum_pct": 10.39,
-        "ziel_gewicht": 0.0,
-        "status": "—",
-        "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+        "momentum_13612u": 0.045482008638073834,
+        "momentum_pct": 4.55,
+        "ziel_gewicht": 0.25,
+        "status": "GEWÄHLT",
+        "begruendung": "Top-4 Momentum (Rang 2/8)"
       },
       {
         "ticker": "VEA",
         "name": "Dev. ex-US",
         "rolle": "Offensiv",
         "rang": 3,
-        "momentum_13612u": 0.09432163129245164,
-        "momentum_pct": 9.43,
-        "ziel_gewicht": 0.0,
-        "status": "—",
-        "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+        "momentum_13612u": 0.03880937172337609,
+        "momentum_pct": 3.88,
+        "ziel_gewicht": 0.25,
+        "status": "GEWÄHLT",
+        "begruendung": "Top-4 Momentum (Rang 3/8)"
       },
       {
-        "ticker": "SPY",
-        "name": "S&P 500",
+        "ticker": "IWM",
+        "name": "Russell 2000",
         "rolle": "Offensiv",
         "rang": 4,
-        "momentum_13612u": 0.09244971282524211,
-        "momentum_pct": 9.24,
-        "ziel_gewicht": 0.0,
-        "status": "—",
-        "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
-      },
-      {
-        "ticker": "VWO",
-        "name": "EM Stocks",
-        "rolle": "Offensiv",
-        "rang": 5,
-        "momentum_13612u": 0.07525867921569662,
-        "momentum_pct": 7.53,
-        "ziel_gewicht": 0.0,
-        "status": "—",
-        "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+        "momentum_13612u": 0.03069766794915879,
+        "momentum_pct": 3.07,
+        "ziel_gewicht": 0.25,
+        "status": "GEWÄHLT",
+        "begruendung": "Top-4 Momentum (Rang 4/8)"
       },
       {
         "ticker": "VNQ",
         "name": "US REITs",
         "rolle": "Offensiv",
-        "rang": 6,
-        "momentum_13612u": 0.026214543445272215,
-        "momentum_pct": 2.62,
+        "rang": 5,
+        "momentum_13612u": 0.022802781509779685,
+        "momentum_pct": 2.28,
         "ziel_gewicht": 0.0,
         "status": "—",
-        "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+        "begruendung": "Rang 5/8 — unter Top-4, nicht im Ziel"
       },
       {
         "ticker": "IEF",
         "name": "Treasury 7-10Y",
         "rolle": "Offensiv",
-        "rang": 7,
-        "momentum_13612u": -0.010381235846025183,
-        "momentum_pct": -1.04,
+        "rang": 6,
+        "momentum_13612u": -2.8264788978077382e-05,
+        "momentum_pct": -0.0,
         "ziel_gewicht": 0.0,
         "status": "—",
-        "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+        "begruendung": "Rang 6/8 — unter Top-4, nicht im Ziel"
       },
       {
         "ticker": "TLT",
         "name": "Treasury 20+Y",
         "rolle": "Offensiv",
-        "rang": 8,
-        "momentum_13612u": -0.02330944074976471,
-        "momentum_pct": -2.33,
+        "rang": 7,
+        "momentum_13612u": -0.0024949603856164737,
+        "momentum_pct": -0.25,
         "ziel_gewicht": 0.0,
         "status": "—",
-        "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+        "begruendung": "Rang 7/8 — unter Top-4, nicht im Ziel"
+      },
+      {
+        "ticker": "VWO",
+        "name": "EM Stocks",
+        "rolle": "Offensiv",
+        "rang": 8,
+        "momentum_13612u": -0.034917284743338356,
+        "momentum_pct": -3.49,
+        "ziel_gewicht": 0.0,
+        "status": "—",
+        "begruendung": "Rang 8/8 — unter Top-4, nicht im Ziel"
       }
     ],
     "defensiv": [
@@ -193,19 +226,19 @@
         "name": "Treasury 1-3Y",
         "rolle": "Defensiv",
         "rang": 1,
-        "momentum_13612u": 0.007665266918263414,
-        "momentum_pct": 0.77,
-        "ziel_gewicht": 1.0,
-        "status": "100%",
-        "begruendung": "Bester Defensiv-Momentum (Rang 1) + TIP-Crash"
+        "momentum_13612u": 0.010828571669485476,
+        "momentum_pct": 1.08,
+        "ziel_gewicht": 0.0,
+        "status": "Cash-FB",
+        "begruendung": "Bester Defensiv-Momentum (Rang 1) — Fallback bei negativem Slot"
       },
       {
         "ticker": "IEF",
         "name": "Treasury 7-10Y",
         "rolle": "Defensiv",
         "rang": 2,
-        "momentum_13612u": -0.010381235846025183,
-        "momentum_pct": -1.04,
+        "momentum_13612u": -2.8264788978077382e-05,
+        "momentum_pct": -0.0,
         "ziel_gewicht": 0.0,
         "status": "—",
         "begruendung": "Rang 2/2 Defensiv — nicht im Ziel"
@@ -214,11 +247,11 @@
     "canary": {
       "ticker": "TIP",
       "name": "TIPS (Canary)",
-      "momentum_13612u": -0.003971223358523623,
-      "momentum_pct": -0.4,
+      "momentum_13612u": 0.0032290358697343313,
+      "momentum_pct": 0.32,
       "schwelle": 0.0,
-      "status": "CRASH → 100% Defensiv",
-      "begruendung": "TIP-Momentum negativ — Keller-Regel: komplett in besten Defensiv-ETF"
+      "status": "OK → Offensiv-Ranking",
+      "begruendung": "TIP positiv — Top-4 Offensive nach 13612U-Momentum"
     }
   },
   "vergleich_offensiv": [
@@ -227,88 +260,88 @@
       "name": "Commodities",
       "rolle": "Offensiv",
       "rang": 1,
-      "momentum_13612u": 0.2070688409199401,
-      "momentum_pct": 20.71,
-      "ziel_gewicht": 0.0,
-      "status": "—",
-      "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+      "momentum_13612u": 0.1950717217149045,
+      "momentum_pct": 19.51,
+      "ziel_gewicht": 0.25,
+      "status": "GEWÄHLT",
+      "begruendung": "Top-4 Momentum (Rang 1/8)"
     },
     {
-      "ticker": "IWM",
-      "name": "Russell 2000",
+      "ticker": "SPY",
+      "name": "S&P 500",
       "rolle": "Offensiv",
       "rang": 2,
-      "momentum_13612u": 0.10393926042921575,
-      "momentum_pct": 10.39,
-      "ziel_gewicht": 0.0,
-      "status": "—",
-      "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+      "momentum_13612u": 0.045482008638073834,
+      "momentum_pct": 4.55,
+      "ziel_gewicht": 0.25,
+      "status": "GEWÄHLT",
+      "begruendung": "Top-4 Momentum (Rang 2/8)"
     },
     {
       "ticker": "VEA",
       "name": "Dev. ex-US",
       "rolle": "Offensiv",
       "rang": 3,
-      "momentum_13612u": 0.09432163129245164,
-      "momentum_pct": 9.43,
-      "ziel_gewicht": 0.0,
-      "status": "—",
-      "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+      "momentum_13612u": 0.03880937172337609,
+      "momentum_pct": 3.88,
+      "ziel_gewicht": 0.25,
+      "status": "GEWÄHLT",
+      "begruendung": "Top-4 Momentum (Rang 3/8)"
     },
     {
-      "ticker": "SPY",
-      "name": "S&P 500",
+      "ticker": "IWM",
+      "name": "Russell 2000",
       "rolle": "Offensiv",
       "rang": 4,
-      "momentum_13612u": 0.09244971282524211,
-      "momentum_pct": 9.24,
-      "ziel_gewicht": 0.0,
-      "status": "—",
-      "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
-    },
-    {
-      "ticker": "VWO",
-      "name": "EM Stocks",
-      "rolle": "Offensiv",
-      "rang": 5,
-      "momentum_13612u": 0.07525867921569662,
-      "momentum_pct": 7.53,
-      "ziel_gewicht": 0.0,
-      "status": "—",
-      "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+      "momentum_13612u": 0.03069766794915879,
+      "momentum_pct": 3.07,
+      "ziel_gewicht": 0.25,
+      "status": "GEWÄHLT",
+      "begruendung": "Top-4 Momentum (Rang 4/8)"
     },
     {
       "ticker": "VNQ",
       "name": "US REITs",
       "rolle": "Offensiv",
-      "rang": 6,
-      "momentum_13612u": 0.026214543445272215,
-      "momentum_pct": 2.62,
+      "rang": 5,
+      "momentum_13612u": 0.022802781509779685,
+      "momentum_pct": 2.28,
       "ziel_gewicht": 0.0,
       "status": "—",
-      "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+      "begruendung": "Rang 5/8 — unter Top-4, nicht im Ziel"
     },
     {
       "ticker": "IEF",
       "name": "Treasury 7-10Y",
       "rolle": "Offensiv",
-      "rang": 7,
-      "momentum_13612u": -0.010381235846025183,
-      "momentum_pct": -1.04,
+      "rang": 6,
+      "momentum_13612u": -2.8264788978077382e-05,
+      "momentum_pct": -0.0,
       "ziel_gewicht": 0.0,
       "status": "—",
-      "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+      "begruendung": "Rang 6/8 — unter Top-4, nicht im Ziel"
     },
     {
       "ticker": "TLT",
       "name": "Treasury 20+Y",
       "rolle": "Offensiv",
-      "rang": 8,
-      "momentum_13612u": -0.02330944074976471,
-      "momentum_pct": -2.33,
+      "rang": 7,
+      "momentum_13612u": -0.0024949603856164737,
+      "momentum_pct": -0.25,
       "ziel_gewicht": 0.0,
       "status": "—",
-      "begruendung": "TIP-Canary negativ → nur Defensiv aktiv"
+      "begruendung": "Rang 7/8 — unter Top-4, nicht im Ziel"
+    },
+    {
+      "ticker": "VWO",
+      "name": "EM Stocks",
+      "rolle": "Offensiv",
+      "rang": 8,
+      "momentum_13612u": -0.034917284743338356,
+      "momentum_pct": -3.49,
+      "ziel_gewicht": 0.0,
+      "status": "—",
+      "begruendung": "Rang 8/8 — unter Top-4, nicht im Ziel"
     }
   ],
   "vergleich_defensiv": [
@@ -317,19 +350,19 @@
       "name": "Treasury 1-3Y",
       "rolle": "Defensiv",
       "rang": 1,
-      "momentum_13612u": 0.007665266918263414,
-      "momentum_pct": 0.77,
-      "ziel_gewicht": 1.0,
-      "status": "100%",
-      "begruendung": "Bester Defensiv-Momentum (Rang 1) + TIP-Crash"
+      "momentum_13612u": 0.010828571669485476,
+      "momentum_pct": 1.08,
+      "ziel_gewicht": 0.0,
+      "status": "Cash-FB",
+      "begruendung": "Bester Defensiv-Momentum (Rang 1) — Fallback bei negativem Slot"
     },
     {
       "ticker": "IEF",
       "name": "Treasury 7-10Y",
       "rolle": "Defensiv",
       "rang": 2,
-      "momentum_13612u": -0.010381235846025183,
-      "momentum_pct": -1.04,
+      "momentum_13612u": -2.8264788978077382e-05,
+      "momentum_pct": -0.0,
       "ziel_gewicht": 0.0,
       "status": "—",
       "begruendung": "Rang 2/2 Defensiv — nicht im Ziel"
@@ -338,18 +371,32 @@
   "canary_detail": {
     "ticker": "TIP",
     "name": "TIPS (Canary)",
-    "momentum_13612u": -0.003971223358523623,
-    "momentum_pct": -0.4,
+    "momentum_13612u": 0.0032290358697343313,
+    "momentum_pct": 0.32,
     "schwelle": 0.0,
-    "status": "CRASH → 100% Defensiv",
-    "begruendung": "TIP-Momentum negativ — Keller-Regel: komplett in besten Defensiv-ETF"
+    "status": "OK → Offensiv-Ranking",
+    "begruendung": "TIP positiv — Top-4 Offensive nach 13612U-Momentum"
   },
   "regel_text": "Regel: TIP (Canary) negativ → 100 % Treasury 1-3Y. Sonst Top-4 aus 8 Offensive; pro Slot mit negativem Momentum → SHY.",
   "momentum_methode": "13612U = Ø(1M, 3M, 6M, 12M Rendite) — Keller/TuringTrader",
-  "verkaufen": [],
-  "kaufen": [],
-  "verkaufen_signal": [],
-  "kaufen_signal": [],
+  "verkaufen": [
+    "IS0F"
+  ],
+  "kaufen": [
+    "SXRS",
+    "I500",
+    "EXUS",
+    "XRS2"
+  ],
+  "verkaufen_signal": [
+    "SHY"
+  ],
+  "kaufen_signal": [
+    "DBC",
+    "SPY",
+    "VEA",
+    "IWM"
+  ],
   "meine_aktien": [
     "SHY"
   ],
@@ -359,21 +406,72 @@
   "kapital_eur": 100000,
   "handelsanweisungen": [
     {
-      "aktion": "⚪ HALTEN",
+      "aktion": "🔴 VERKAUFEN",
       "ticker": "IS0F",
       "signal_ticker": "SHY",
       "isin": "IE00BYXPSP02",
       "name": "iShares USD Treasury 1-3yr UCITS (Acc)",
-      "grund": "Gewicht unverändert · Ziel 100%",
+      "grund": "Monats-Rebalancing · Signal SHY → Verkauf IS0F",
       "prev": 1.0,
-      "new": 1.0,
-      "delta": 0.0,
+      "new": 0.0,
+      "delta": -1.0,
+      "prioritaet": "Plan"
+    },
+    {
+      "aktion": "🟢 KAUFEN",
+      "ticker": "SXRS",
+      "signal_ticker": "DBC",
+      "isin": "IE00BDFL4P12",
+      "name": "iShares Diversified Commodity Swap UCITS ETF (Acc)",
+      "grund": "HAA Top-4 / Defensive · Signal DBC → Kauf SXRS · Ziel 25%",
+      "prev": 0.0,
+      "new": 0.25,
+      "delta": 0.25,
       "prioritaet": "Plan",
-      "ziel_eur": 100000
+      "ziel_eur": 25000
+    },
+    {
+      "aktion": "🟢 KAUFEN",
+      "ticker": "I500",
+      "signal_ticker": "SPY",
+      "isin": "IE00BMTX1Y45",
+      "name": "iShares S&P 500 Swap UCITS (Acc)",
+      "grund": "HAA Top-4 / Defensive · Signal SPY → Kauf I500 · Ziel 25%",
+      "prev": 0.0,
+      "new": 0.25,
+      "delta": 0.25,
+      "prioritaet": "Plan",
+      "ziel_eur": 25000
+    },
+    {
+      "aktion": "🟢 KAUFEN",
+      "ticker": "EXUS",
+      "signal_ticker": "VEA",
+      "isin": "IE0006WW1TQ4",
+      "name": "Xtrackers MSCI World ex USA UCITS 1C",
+      "grund": "HAA Top-4 / Defensive · Signal VEA → Kauf EXUS · Ziel 25%",
+      "prev": 0.0,
+      "new": 0.25,
+      "delta": 0.25,
+      "prioritaet": "Plan",
+      "ziel_eur": 25000
+    },
+    {
+      "aktion": "🟢 KAUFEN",
+      "ticker": "XRS2",
+      "signal_ticker": "IWM",
+      "isin": "IE00BJZ2DD79",
+      "name": "Xtrackers Russell 2000 UCITS ETF 1C",
+      "grund": "HAA Top-4 / Defensive · Signal IWM → Kauf XRS2 · Ziel 25%",
+      "prev": 0.0,
+      "new": 0.25,
+      "delta": 0.25,
+      "prioritaet": "Plan",
+      "ziel_eur": 25000
     }
   ],
   "rebal_freq": "monthly",
-  "kursstand": "2026-08-31",
-  "kurse_tage_alt": 4,
+  "kursstand": "2026-11-27",
+  "kurse_tage_alt": 3,
   "hinweis": "Monatsende-Signal (US-ETF) → Umschichtung 1. Handelstag · Kauf/Verkauf = Scalable UCITS (gettex)"
 }
