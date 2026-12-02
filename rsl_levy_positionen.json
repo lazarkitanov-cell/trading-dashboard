@@ -284,7 +284,7 @@
     "SYM"
   ],
   "known_partial_value_usd": 8462.45,
-  "live_fingerprint": "1c938775ed06c50490bb7c7015d2c1204a70ebdb1942e7dbcd92ed921536fe46",
+  "live_fingerprint": "c389eca018217b5ee87ca81d9d6b6088a89069880ae51352a414f005cede1928",
   "meine_aktien": [
     "BTSG",
     "GEN",
@@ -736,10 +736,10 @@
   ],
   "signal_basis": "completed_close_per_ticker",
   "strategie": "RSL Levy Momentum V7.4.5",
-  "sync_ts": "2026-12-02T10:31:30.159404+00:00",
+  "sync_ts": "2026-12-02T10:42:23.666877+00:00",
   "target_pct": 1.0,
   "universe": "Retrospektive heutige Mitglieder/Screener; Survivorship- und Auswahl-Bias; expliziter Ausschluss: FTV, HBM, LUV, NVT, OTIS, SMTOF",
   "universumsstatus": {},
   "verkaufen": [],
-  "dashboard_fingerprint": "933b0742f97b17c0af8d20e3d67d9e2a8dfcf3676095182e5ceade34e6bbe634"
+  "dashboard_fingerprint": "97c015f2d5ce909aff40c29fc1af7310b8951603840038a6d382c2ca3b962dd2"
 }
