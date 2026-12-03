@@ -14,10 +14,10 @@
     "WMT"
   ],
   "tickers": [
+    "PANW",
     "DIS",
     "ANET",
     "TSLA",
-    "COST",
     "WMT"
   ],
   "rsl_data": {
@@ -33,8 +33,8 @@
       "status": "BUY",
       "kurs_usd": 198.88,
       "kurs_eur": 183.4,
-      "rang": 3,
-      "grund": "freier Platz"
+      "rang": 4,
+      "grund": "5+ Ränge besser"
     },
     "COST": {
       "name": "Costco",
@@ -45,11 +45,11 @@
       "exit_threshold": 0.9,
       "puffer": 16.898725040612028,
       "puffer_basis": "effective_rsl_exit_threshold",
-      "status": "OK",
+      "status": "SELL",
       "kurs_usd": 1090.29,
       "kurs_eur": 1005.44,
-      "rang": 11,
-      "grund": "Top-Puffer"
+      "rang": 12,
+      "grund": "durch TSLA ersetzt"
     },
     "DIS": {
       "name": "Disney",
@@ -63,7 +63,7 @@
       "status": "SELL",
       "kurs_usd": 131.35,
       "kurs_eur": 121.13,
-      "rang": 2,
+      "rang": 3,
       "grund": "Teilverkauf zur Zielgewichtung; Auswahl: Top-Puffer"
     },
     "GILD": {
@@ -78,8 +78,23 @@
       "status": "SELL",
       "kurs_usd": 174.21,
       "kurs_eur": 160.65,
-      "rang": 21,
+      "rang": 23,
       "grund": "Trend/Ranking nicht mehr erfüllt"
+    },
+    "PANW": {
+      "name": "Palo Alto Networks",
+      "sektor": "—",
+      "rsl": 1.1411,
+      "rsl_peak": 1.1410891368359302,
+      "trail": 0.7417079389433546,
+      "exit_threshold": 0.9,
+      "puffer": 26.787681870658897,
+      "puffer_basis": "effective_rsl_exit_threshold",
+      "status": "BUY",
+      "kurs_usd": 404.58,
+      "kurs_eur": 373.09,
+      "rang": 2,
+      "grund": "freier Platz"
     },
     "PG": {
       "name": "Procter & Gamble",
@@ -93,8 +108,8 @@
       "status": "SELL",
       "kurs_usd": 174.32,
       "kurs_eur": 160.75,
-      "rang": 14,
-      "grund": "durch TSLA ersetzt"
+      "rang": 15,
+      "grund": "durch ANET ersetzt"
     },
     "TSLA": {
       "name": "Tesla",
@@ -108,7 +123,7 @@
       "status": "BUY",
       "kurs_usd": 424.59,
       "kurs_eur": 391.55,
-      "rang": 4,
+      "rang": 5,
       "grund": "5+ Ränge besser"
     },
     "WMT": {
@@ -123,15 +138,17 @@
       "status": "OK",
       "kurs_usd": 126.64,
       "kurs_eur": 116.78,
-      "rang": 47,
+      "rang": 48,
       "grund": "Mindesthaltezeit"
     }
   },
   "kaufen": [
     "ANET",
+    "PANW",
     "TSLA"
   ],
   "verkaufen": [
+    "COST",
     "DIS",
     "GILD",
     "PG"
@@ -142,7 +159,7 @@
       "aktion": "🟢 KAUFEN",
       "ticker": "ANET",
       "name": "Arista Networks",
-      "grund": "freier Platz",
+      "grund": "5+ Ränge besser",
       "prioritaet": "Plan",
       "shares_delta": 12,
       "current_shares": 0,
@@ -151,13 +168,24 @@
     {
       "action": "VERKAUFEN",
       "aktion": "🔴 VERKAUFEN",
+      "ticker": "COST",
+      "name": "Costco",
+      "grund": "durch TSLA ersetzt",
+      "prioritaet": "Plan",
+      "shares_delta": -2,
+      "current_shares": 2,
+      "target_shares": 0
+    },
+    {
+      "action": "VERKAUFEN",
+      "aktion": "🔴 VERKAUFEN",
       "ticker": "DIS",
       "name": "Disney",
       "grund": "Teilverkauf zur Zielgewichtung; Auswahl: Top-Puffer",
       "prioritaet": "Plan",
-      "shares_delta": -3,
+      "shares_delta": -4,
       "current_shares": 21,
-      "target_shares": 18
+      "target_shares": 17
     },
     {
       "action": "VERKAUFEN",
@@ -171,11 +199,22 @@
       "target_shares": 0
     },
     {
+      "action": "KAUFEN",
+      "aktion": "🟢 KAUFEN",
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "grund": "freier Platz",
+      "prioritaet": "Plan",
+      "shares_delta": 6,
+      "current_shares": 0,
+      "target_shares": 6
+    },
+    {
       "action": "VERKAUFEN",
       "aktion": "🔴 VERKAUFEN",
       "ticker": "PG",
       "name": "Procter & Gamble",
-      "grund": "durch TSLA ersetzt",
+      "grund": "durch ANET ersetzt",
       "prioritaet": "Plan",
       "shares_delta": -14,
       "current_shares": 14,
@@ -202,7 +241,7 @@
       "shares_delta": 12,
       "current_shares": 0,
       "target_shares": 12,
-      "rank": 3,
+      "rank": 4,
       "rsl": 1.0982,
       "rsl_peak": 1.0981798236330271,
       "rsl_trailing_threshold": 0.7138168853614677,
@@ -214,16 +253,16 @@
       "estimated_price_usd": 198.88,
       "estimated_price_eur": 183.4,
       "estimated_order_eur": 2200.83,
-      "reason": "freier Platz"
+      "reason": "5+ Ränge besser"
     },
     {
       "ticker": "COST",
       "company_name": "Costco",
-      "action": "HALTEN",
-      "shares_delta": 0,
+      "action": "VERKAUFEN",
+      "shares_delta": -2,
       "current_shares": 2,
-      "target_shares": 2,
-      "rank": 11,
+      "target_shares": 0,
+      "rank": 12,
       "rsl": 1.0521,
       "rsl_peak": 1.1003222263831944,
       "rsl_trailing_threshold": 0.7152094471490764,
@@ -234,17 +273,17 @@
       "earliest_regular_exit": "2026-11-26",
       "estimated_price_usd": 1090.29,
       "estimated_price_eur": 1005.44,
-      "estimated_order_eur": 0.0,
-      "reason": "Top-Puffer"
+      "estimated_order_eur": 2010.88,
+      "reason": "durch TSLA ersetzt"
     },
     {
       "ticker": "DIS",
       "company_name": "Disney",
       "action": "VERKAUFEN",
-      "shares_delta": -3,
+      "shares_delta": -4,
       "current_shares": 21,
-      "target_shares": 18,
-      "rank": 2,
+      "target_shares": 17,
+      "rank": 3,
       "rsl": 1.1109,
       "rsl_peak": 1.1139396963271229,
       "rsl_trailing_threshold": 0.7240608026126298,
@@ -255,7 +294,7 @@
       "earliest_regular_exit": "2026-12-03",
       "estimated_price_usd": 131.35,
       "estimated_price_eur": 121.13,
-      "estimated_order_eur": 363.38,
+      "estimated_order_eur": 484.51,
       "reason": "Teilverkauf zur Zielgewichtung; Auswahl: Top-Puffer"
     },
     {
@@ -265,7 +304,7 @@
       "shares_delta": -13,
       "current_shares": 13,
       "target_shares": 0,
-      "rank": 21,
+      "rank": 23,
       "rsl": 1.0372,
       "rsl_peak": 1.1264647334158282,
       "rsl_trailing_threshold": 0.7322020767202884,
@@ -280,13 +319,34 @@
       "reason": "Trend/Ranking nicht mehr erfüllt"
     },
     {
+      "ticker": "PANW",
+      "company_name": "Palo Alto Networks",
+      "action": "KAUFEN",
+      "shares_delta": 6,
+      "current_shares": 0,
+      "target_shares": 6,
+      "rank": 2,
+      "rsl": 1.1411,
+      "rsl_peak": 1.1410891368359302,
+      "rsl_trailing_threshold": 0.7417079389433546,
+      "rsl_exit_threshold": 0.9,
+      "exit_buffer_pct": 26.787681870658897,
+      "holding_days_signal": null,
+      "holding_days_execution": null,
+      "earliest_regular_exit": null,
+      "estimated_price_usd": 404.58,
+      "estimated_price_eur": 373.09,
+      "estimated_order_eur": 2238.57,
+      "reason": "freier Platz"
+    },
+    {
       "ticker": "PG",
       "company_name": "Procter & Gamble",
       "action": "VERKAUFEN",
       "shares_delta": -14,
       "current_shares": 14,
       "target_shares": 0,
-      "rank": 14,
+      "rank": 15,
       "rsl": 1.0441,
       "rsl_peak": 1.0527573259283884,
       "rsl_trailing_threshold": 0.6842922618534525,
@@ -298,7 +358,7 @@
       "estimated_price_usd": 174.32,
       "estimated_price_eur": 160.75,
       "estimated_order_eur": 2250.56,
-      "reason": "durch TSLA ersetzt"
+      "reason": "durch ANET ersetzt"
     },
     {
       "ticker": "TSLA",
@@ -307,7 +367,7 @@
       "shares_delta": 6,
       "current_shares": 0,
       "target_shares": 6,
-      "rank": 4,
+      "rank": 5,
       "rsl": 1.0941,
       "rsl_peak": 1.094087937950405,
       "rsl_trailing_threshold": 0.7111571596677633,
@@ -328,7 +388,7 @@
       "shares_delta": 0,
       "current_shares": 15,
       "target_shares": 15,
-      "rank": 47,
+      "rank": 48,
       "rsl": 1.0061,
       "rsl_peak": 1.0657021562730975,
       "rsl_trailing_threshold": 0.6927064015775134,
@@ -348,7 +408,7 @@
   "score_raw": 100.0,
   "datum": "2026-12-02",
   "datum_heute": "2026-12-02",
-  "sync_ts": "2026-12-03T06:53:44.586595+00:00",
+  "sync_ts": "2026-12-03T11:10:53.975709+00:00",
   "planned_execution_date": "2026-12-03",
   "reason": "Rebalance (biweekly)",
   "warning": "Schlusskursbasierte Schätzung; Stückzahl vor Brokerfreigabe mit aktuellem Open/Kaufkraft prüfen. Ein US-Börsenfeiertag kann das Ausführungsdatum verschieben.",
