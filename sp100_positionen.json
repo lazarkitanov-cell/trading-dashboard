@@ -218,7 +218,7 @@
   "score_raw": 60.0,
   "datum": "2026-12-04",
   "datum_heute": "2026-12-04",
-  "sync_ts": "2026-12-06T12:46:48.614925+00:00",
+  "sync_ts": "2026-12-06T13:04:17.000510+00:00",
   "planned_execution_date": "2026-12-07",
   "reason": "Tägliche Risikoüberwachung",
   "warning": "Schlusskursbasierte Schätzung; Stückzahl vor Brokerfreigabe mit aktuellem Open/Kaufkraft prüfen. Ein US-Börsenfeiertag kann das Ausführungsdatum verschieben.",
